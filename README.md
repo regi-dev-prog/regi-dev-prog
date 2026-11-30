@@ -1,6 +1,6 @@
 # Regev Sela
 
-**SEO & Digital Specialist | Web, Content & AI-Powered Systems**
+**AI Search (GEO) Specialist, International SEO, PPC & Performance Marketing**
 
 I build visibility: sites that rank in Google and get quoted in AI answers.
 Strategy, content, the build and the search work, by one person.
