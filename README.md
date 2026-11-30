@@ -1,16 +1,21 @@
-## Hi there 👋
+# Regev Sela
 
-<!--
-**regi-dev-prog/regi-dev-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SEO & Digital Specialist | Web, Content & AI-Powered Systems**
 
-Here are some ideas to get you started:
+I build visibility: sites that rank in Google and get quoted in AI answers.
+Strategy, content, the build and the search work, by one person.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What's here
+
+**[invested-luxury](https://github.com/regi-dev-prog/invested-luxury)** · the codebase behind InvestedLuxury.com, a luxury fashion
+publication I designed, built and run. Next.js 14 (App Router), TypeScript,
+Sanity, Tailwind, Vercel, plus scripts that publish to Instagram, Facebook
+and Pinterest and keep the content pipeline running.
+
+### What I work with
+
+- **Search:** technical SEO, GEO, schema, hreflang, international SEO
+- **Build:** Next.js, TypeScript, Sanity, WordPress, Elementor
+- **AI:** LLM-powered research and content workflows, automations
+
+[regevsela.com](https://regevsela.com) · [LinkedIn](https://www.linkedin.com/in/regev-sela/)
